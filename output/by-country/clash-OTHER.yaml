@@ -5,14 +5,15 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - xiaohe
-  server: 104.18.41.190
+  server: 8.47.69.0
   port: 443
   udp: true
   type: vless
   uuid: 53580685-9d8b-42ca-9b84-c93765d9b952
   tls: true
   servername: institutes-creativity-cards-affairs.trycloudflare.com
-  skip-cert-verify: true
+  skip-cert-verify: false
+  client-fingerprint: firefox
   network: ws
   ws-opts:
     path: /vl-53580685
