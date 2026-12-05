@@ -5,12 +5,12 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaohe
-  server: 5641sdds.df6h451rh.xin
+  server: 71cef67c-tpwo00-tr6hvd-tng5.nw4.hyhuawei.com
   port: 443
   udp: true
-  type: anytls
-  password: 0324fbc29561
-  sni: images.ctfassets.net
+  type: hysteria2
+  password: 2ec58858-976b-11ea-82ef-f23c9164ca5d
+  sni: 71cef67c-tpwo00-tr6hvd-tng5.nw4.hyhuawei.com
   skip-cert-verify: true
 - name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe
   server: ibsdsf.df6h451rh.xin
